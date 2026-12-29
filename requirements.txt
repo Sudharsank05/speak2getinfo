@@ -1,0 +1,18 @@
+# Resolved together for Python 3.12 on Linux x86_64. Every package installs from a prebuilt CPU wheel.
+streamlit==1.69.0
+faster-whisper==1.2.1
+ctranslate2==4.9.5
+av==17.1.0  # faster-whisper 1.2.1 breaks with PyAV 19
+onnxruntime==1.32.0
+tokenizers==0.23.3
+huggingface-hub==2.8.0
+faiss-cpu==1.16.1
+numpy==2.6.0
+pypdf==7.4.2
+trafilatura==2.4.0
+beautifulsoup4==4.15.0
+lxml==6.2.1
+requests==2.34.2
+num2words==0.5.6
+# PyPI only has a source build of llama-cpp-python, so point at the prebuilt wheel directly.
+llama-cpp-python @ https://github.com/abetlen/llama-cpp-python/releases/download/v0.3.38/llama_cpp_python-0.3.38-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl ; sys_platform == "linux" and platform_machine == "x86_64"
